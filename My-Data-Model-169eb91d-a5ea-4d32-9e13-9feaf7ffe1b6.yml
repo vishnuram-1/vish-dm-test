@@ -31,6 +31,24 @@ pages:
             formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
           - id: inode-3kb5TXjW54u4nZqm5VsHhj/PRICE
             formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+          - id: X9D4HKktjR
+            formula: '[Quantity] * [Price]'
+            name: Revenue
+            format:
+              kind: number
+              formatString: $,.2f
+          - id: n-G84wUSqx
+            formula: '[Quantity] * [Cost]'
+            name: COGS
+            format:
+              kind: number
+              formatString: $,.2f
+          - id: H99Avn52HI
+            formula: '[Revenue] - [COGS]'
+            name: Profit
+            format:
+              kind: number
+              formatString: $,.2f
           - id: inode-3kb5TXjW54u4nZqm5VsHhj/PRODUCT_TYPE
             formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
           - id: inode-3kb5TXjW54u4nZqm5VsHhj/PRODUCT_FAMILY
@@ -75,6 +93,9 @@ pages:
           - inode-3kb5TXjW54u4nZqm5VsHhj/QUANTITY
           - inode-3kb5TXjW54u4nZqm5VsHhj/COST
           - inode-3kb5TXjW54u4nZqm5VsHhj/PRICE
+          - X9D4HKktjR
+          - n-G84wUSqx
+          - H99Avn52HI
           - inode-3kb5TXjW54u4nZqm5VsHhj/PRODUCT_TYPE
           - inode-3kb5TXjW54u4nZqm5VsHhj/PRODUCT_FAMILY
           - inode-3kb5TXjW54u4nZqm5VsHhj/PRODUCT_LINE
